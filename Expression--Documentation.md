@@ -1,4 +1,19 @@
 # Expression Documentation
+## !=
+### Calling
+
+
+* !=(left, right)
+
+### Arguments
+
+
+
+### Description
+Not equal.
+
+---
+
 ## *
 ### Calling
 
@@ -6,14 +21,11 @@
 * *(left, right)
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Returns the dot product of the two arguments.
 
@@ -26,14 +38,11 @@ Returns the dot product of the two arguments.
 * +(left, right)
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Returns the sum of the two arguments.
 
@@ -46,14 +55,11 @@ Returns the sum of the two arguments.
 * -(left, right)
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Returns the difference between the two arguments.
 
@@ -66,14 +72,11 @@ Returns the difference between the two arguments.
 * /(left, right)
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Returns the division of the two arguments.
 
@@ -230,7 +233,7 @@ LIKE.
 
 ---
 
-## MAX
+## LOGMOCK
 ### Calling
 
 
@@ -238,12 +241,23 @@ LIKE.
 ### Arguments
 
 
-* must satisfy one of 
 
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+### Description
+Returns a mock log table.
+
+---
+
+## MAX
+### Calling
+
+
+
+### Arguments
+must satisfy one of 
+
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Takes the maximum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
 
@@ -255,14 +269,11 @@ Takes the maximum element in the group. Works with Ints, Floats, Strings, Boolea
 
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Takes the minimum element in the group. Works with Ints, Floats, Strings, Booleans, Times, Durations.
 
@@ -306,10 +317,9 @@ Logic OR.
 ### Arguments
 
 
-* at least 2 arguments may be provided
-* the 1st argument must be of type Int  
-* the 2nd argument must be of type String  
-* if the 3rd argument is provided, then the 3rd argument must be of type String   
+* at least 3 arguments may be provided
+* the 1st argument must be of type Int32  
+* the 2nd argument must be of type Int32  
 
 ### Description
 Returns a random list of tuples.
@@ -324,10 +334,9 @@ Returns a random list of tuples.
 ### Arguments
 
 
-* at least 2 arguments may be provided
-* the 1st argument must be of type Int  
-* the 2nd argument must be of type String  
-* if the 3rd argument is provided, then the 3rd argument must be of type String   
+* at least 3 arguments may be provided
+* the 1st argument must be of type Int32  
+* the 2nd argument must be of type Int32  
 
 ### Description
 Returns a list of tuples.
@@ -340,14 +349,11 @@ Returns a list of tuples.
 
 
 ### Arguments
+must satisfy one of 
 
-
-* must satisfy one of 
-
-	* all arguments must be of type Int  
-	* all arguments must be of type Float  
+* index 1 family must be same
+* index 2 family must be same
  
-
 ### Description
 Sums Floats, Ints or Durations in the group. You may not mix types.
 
